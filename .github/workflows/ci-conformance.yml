@@ -26,11 +26,11 @@ jobs:
     if: github.repository != 'cocoindex-io/.github'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           path: target
           sparse-checkout: .github/workflows
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           repository: cocoindex-io/.github
           ref: v1

@@ -42,7 +42,7 @@ jobs:
     steps:
       # The path filter diffs pushes and merge groups with git, and pull
       # requests through the API.
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         if: github.event_name == 'push' || github.event_name == 'merge_group'
         with:
           fetch-depth: 1
@@ -70,7 +70,7 @@ jobs:
     if: needs.changes.outputs.full == 'true' && needs.changes.outputs.code != 'false'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - run: echo "Replace with the repository's build and tests."
 
   # The one check to require. Passes when every job above passed or was

@@ -18,7 +18,7 @@ jobs:
     if: github.event.pull_request.draft != true
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
       - name: Unit tests
         run: uv run --no-project --with pyyaml==6.0.3 --with pytest==9.1.1 pytest -q scripts
